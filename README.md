@@ -81,11 +81,15 @@ The fire protection system remains active regardless of the selected operating m
 
 ## Documentation
 
-Additional documentation is available in the **docs/** folder:
+Additional documentation is available in the **Documents/** folder:
 
-- Circuit diagram (Tinkercad)
-- Software flowchart
-- Project report
+| Flow Chart | Circuit Diagram |
+|------------|-----------------|
+| ![](Documents/FlowChart.png) | ![](Documents/Tinkercard-Circuit.png) |
+
+---
+
+
 
 ---
 
